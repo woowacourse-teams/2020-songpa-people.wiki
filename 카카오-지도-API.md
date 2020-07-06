@@ -1,8 +1,5 @@
 - [x] 지역에 있는 가게 정보 가져올 수 있는지 확인
 - [x] 요청, 응답 정리
-- [x] 화면에 마킹하는 API 제공 여부
-  - [이미지로 마커 생성](https://apis.map.kakao.com/web/sample/basicMarkerImage/)
-  - cf. [마커 클러스터러](https://apis.map.kakao.com/web/sample/basicClusterer/) 화면에 뿌려줄 때 사용해도 좋을 것 같아요.
 - [x] 요금
 - [ ] (Optional) 다른 API에 비해 좋은 점, 혹은 우려되는 점
 
