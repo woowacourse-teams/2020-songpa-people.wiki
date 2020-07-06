@@ -7,6 +7,7 @@
   - 위치 기반 검색이 가능해서 누락되는 데이터 없이 검색 가능
 
 # 카카오 지도 API
+[카카오 로컬 API](https://developers.kakao.com/docs/latest/ko/local/dev-guide)
 
 월간 제공량
 
