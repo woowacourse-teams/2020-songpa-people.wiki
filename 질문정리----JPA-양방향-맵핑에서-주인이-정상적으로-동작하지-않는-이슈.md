@@ -103,7 +103,7 @@ team에 아무런 member가 없다고 나오네요..
 
 원인은 영속성 컨텍스트의 1차 캐시였습니다.
 
-teamRepository.findById 를 할때 1차 캐시에 있는'멤버가 없는팀'을 가져오는 것이었습니다.
+teamRepository.findById 를 할때 1차 캐시에 있는 '멤버가 없는팀'을 가져오는 것이었습니다.
 
 그래서 캐시를 제거하기 위해 EntityManager를 만들고 clear메서드 호출을 통해 캐시를 지워보았습니다.
 
