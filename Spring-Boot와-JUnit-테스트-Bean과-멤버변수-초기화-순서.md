@@ -73,5 +73,5 @@ class KakaoTest {
     ..
 }
 ```
-기타
+기타 참고   
 생성 순서: static -> 멤버변수 -> 생성자 -> @Autowired
