@@ -55,10 +55,10 @@ class KakaoTest {
 class KakaoTest {
     @Autowired
     private KakaoProperties kakaoProperties;
-	private KakaoPlaceCaller kakaoPlaceCaller;
+    private KakaoPlaceCaller kakaoPlaceCaller;
     
-	@BeforeEach()
-	void setUp() {
+    @BeforeEach()
+    void setUp() {
     	kakaoPlaceCaller = new KakaoPlaceCaller(kakaoProperties);
     }
 ```
@@ -81,19 +81,20 @@ class KakaoTest {
 
 추가적으로 공유하고 싶은 내용 !
 
-### Bean과 관련된 멤버변수 초기화는 생성자 안에서 해주자
+### Bean 초기화 전에 멤버변수 초기화된다.
 
 ```java
 class KakaoPalceCaller {
-	private KakaoProperties kakaoProperties;
-    private final String kakaoApiKey = kakaoProperties.getKey(); // (2)
+    private KakaoProperties kakaoProperties;
+    private int number = 1; // (2)
+    private final String kakaoApiKey = kakaoProperties.getKey(); // (3)
 
     public KakaoPlaceCaller(KakaoProperties kakaoProperties) { // (1)
-        this.kakaoProperties = kakaoProperties; // (3)
+        this.kakaoProperties = kakaoProperties; // (4)
     }
 ```
 
-생성자를 초기화하기도 전에 주입 받은 Bean과 관련된 멤버변수 초기화를 진행한다!
+생성자를 초기화하기도 전에 멤버변수 초기화를 진행한다!
 
 
 
@@ -101,12 +102,13 @@ class KakaoPalceCaller {
 
 ```java
 class KakaoPalceCaller {
+    private int number = 1; // (2)
     private final KakaoProperties kakaoProperties;
     private final String kakaoApiKey;
 
     public KakaoPlaceCaller(KakaoProperties kakaoProperties) { // (1)
-        this.kakaoProperties = kakaoProperties; // (2)
-        this.kakaoApiKey = kakaoProperties.getKey(); // (3)
+        this.kakaoProperties = kakaoProperties; // (3)
+        this.kakaoApiKey = kakaoProperties.getKey(); // (4)
     }
 ```
 
