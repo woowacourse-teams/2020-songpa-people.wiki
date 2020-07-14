@@ -73,42 +73,5 @@ class KakaoTest {
     ..
 }
 ```
-
-
-
-
----
-
-추가적으로 공유하고 싶은 내용 !
-
-### Bean 초기화 전에 멤버변수 초기화된다.
-
-```java
-class KakaoPalceCaller {
-    private KakaoProperties kakaoProperties;
-    private int number = 1; // (2)
-    private final String kakaoApiKey = kakaoProperties.getKey(); // (3)
-
-    public KakaoPlaceCaller(KakaoProperties kakaoProperties) { // (1)
-        this.kakaoProperties = kakaoProperties; // (4)
-    }
-```
-
-생성자를 초기화하기도 전에 멤버변수 초기화를 진행한다!
-
-
-
-아래와 같이 사용하자.
-
-```java
-class KakaoPalceCaller {
-    private int number = 1; // (2)
-    private final KakaoProperties kakaoProperties;
-    private final String kakaoApiKey;
-
-    public KakaoPlaceCaller(KakaoProperties kakaoProperties) { // (1)
-        this.kakaoProperties = kakaoProperties; // (3)
-        this.kakaoApiKey = kakaoProperties.getKey(); // (4)
-    }
-```
-
+기타
+생성 순서: static -> 멤버변수 -> 생성자 -> @Autowired
