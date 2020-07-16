@@ -16,7 +16,6 @@
 
 ## 🧐질문정리
 * [JPA 주인문제 - 학성](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%A7%88%EB%AC%B8%EC%A0%95%EB%A6%AC----JPA-%EC%96%91%EB%B0%A9%ED%96%A5-%EB%A7%B5%ED%95%91%EC%97%90%EC%84%9C-%EC%A3%BC%EC%9D%B8%EC%9D%B4-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88)
-* [JPA 양방향 맵핑 테스트 이슈](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%A7%88%EB%AC%B8%EC%A0%95%EB%A6%AC----JPA-%EC%96%91%EB%B0%A9%ED%96%A5-%EB%A7%B5%ED%95%91%EC%97%90%EC%84%9C-%EC%A3%BC%EC%9D%B8%EC%9D%B4-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88)
 
 ## 🌞 데일리
 * [데일리 노션 링크](https://www.notion.so/bedaa1d880724043b403cec72513ad96?v=e2c44144624d4624b565ac794aec8437)
