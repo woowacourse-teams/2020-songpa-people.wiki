@@ -50,4 +50,4 @@ docker run -p 8082:8080 -v /var/jenkins_home --name jenkins jenkins
 
 > chown jenkins:jenkins /usr/share/jenkins/jenkins.war  
 
-이제 jenkins를 재부팅하면 jenkins가 잘 동작하는 것을 확인할 수 있습니다
+이제 jenkins가 설치된 container를 재부팅하면 jenkins가 잘 동작하는 것을 확인할 수 있습니다
