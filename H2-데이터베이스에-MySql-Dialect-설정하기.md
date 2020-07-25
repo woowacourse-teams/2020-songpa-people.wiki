@@ -39,3 +39,7 @@ dependencies {
 
 - h2database 의 버전을 1.4.199로 명시적으로 낮춘다.
 - 관련 이슈를 찾지는 못했다...
+
+### 설정을 모두 따라했는데 hashtagmap-core 이외의 모듈에서 데이터베이스 관련 기능을 사용했을 때 오류가 난다?
+
+데이터베이스 관련 기능을 사용하는 모듈의 ```build.gradle``` 에 ```runtimeOnly 'com.h2database:h2:1.4.199'``` 를 추가해준다.
