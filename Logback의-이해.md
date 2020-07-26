@@ -69,7 +69,9 @@ slf4j(simple logging facade for java) 를 사용하면 됩니다.
 
 @Slf4j 많이 봤던 어노테이션일 거예요. lombok을 통해서 slf4j를 쉽게 사용할 수 있습니다.
 
-slf4j는 facade 패턴을 적용한 로깅 프레임워크입니다. 쉽게 말해서 slf4j는 로깅을 하기 위한 인터페이스들이고 logback은 skf4j를 구현한 구현체입니다.
+slf4j는 facade 패턴을 적용한 로깅 프레임워크입니다. 
+facade 패턴은 라이브러리 같은 어떤 소프트웨어의 다른 커다란 코드 부분에 대한 간략화된 인터페이스를 제공하는 것을 말합니다.
+쉽게 말해서 slf4j는 로깅을 하기 위한 인터페이스이고 logback은 skf4j를 구현한 구현체입니다.
 
 그래서 logback을 사용해서 로그를 찍기 위해선 @Slf4j 어노테이션을 달아주시고 
 
