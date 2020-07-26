@@ -347,6 +347,35 @@ lombok이 테스트 커버리지에 영향을 미치는 것을 방지하고 싶�
 
 해당 파일에 `lombok.addLombokGeneratedAnnotation = true` 옵션을 추가하면 된다.
 
+lombok 에서 제공하는 어노테이션으로 만든 메서드를 jacoco 리포트에서 제외할 때 제외하고 싶은 클래스 / 메서드에 ```lombok.@Generated``` 어노테이션을 달면 된다.
+
+```java
+@Generated
+@Entity
+@Getter
+@NoArgsConstructor(access = AccessLevel.PROTECTED)
+@EqualsAndHashCode
+public class Place {
+    @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    private String name;
+    private String phoneNumber;
+
+    @Builder
+    public Place(Long id, String name, String phoneNumber) {
+        this.id = id;
+        this.name = name;
+        this.phoneNumber = phoneNumber;
+    }
+
+    public boolean isSamePlace(Place place) {
+        return this.name.equals(place.getName())
+                && this.phoneNumber.equals(place.getPhoneNumber());
+    }
+}
+```
+
 lombok 관련 메서드가 리포트 수집 과정에서 제외되었다.
 
 ![image](https://user-images.githubusercontent.com/39546083/87891306-78355680-ca74-11ea-9e65-f6dc063c277e.png)
