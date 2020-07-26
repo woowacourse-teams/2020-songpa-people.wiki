@@ -37,11 +37,11 @@ SpringBoot에서 설정 파일을 읽어오는 프로세스는 다음과 같은�
 
 제가 web 모듈의 resource 파일 안에 logback-spring.xml 파일을 추가해 둔 상태입니다.
 
-제가 추가한 logback-spring.xml 설정 파일의 설명은 [자바봄 블로그 비밥의 글](https://javabom.tistory.com/68)에 너무 설명이 잘 되어있으니 이 글을 보는 게 좋을 것 같습니다.
+제가 추가한 logback-spring.xml 설정 파일의 설명은 [자바봄 블로그 비밥의 글](https://javabom.tistory.com/68)에 너무 설명이 잘 되어있으니 이 글을 보는 게 제가 정리하는 것보다 좋을 것 같습니다.
 
 설정 파일을 읽어오는 프로세스 3번을 보시면 yml 설정 파일과 xml 설정 파일을 동시에 적용할 수 있는데 yml이 우선 적용이라고 되어있죠?
 
-yml 파일에 설정을 추가해줘서 패키지 별로 **로깅 레벨**을 지정해줄 수 있습니다. 아래와 같이요.
+logback-spring.xml에서 설정한 기본 설정과 별개로 yml 파일에 설정을 추가해줘서 패키지 별로 **로깅 레벨**을 지정해줄 수 있습니다. 아래와 같이요.
 
 ```xml
 logging.level.com.songpapeople.hashtagmap=info
@@ -59,7 +59,7 @@ logging.level.com.songpapeople.hashtagmap.crawler=debug
 
 위의 순서대로 높은 레벨을 가지는 건데요. 출력 레벨을 설정하면 설정 레벨 보다 낮은 레벨의 로그는 무시합니다.
 
-예를 들어 로깅 레벨 설정을 3순위인 INFO로 설정했다면 4단계 DEBUG와 5단계 TRACE의 로그는 무시되는 거예요.
+예를 들어 로깅 레벨 설정을 3순위인 INFO로 설정했다면 4순위 DEBUG와 5순위 TRACE의 로그는 무시되는 거예요.
 
 ## Logback 사용
 
@@ -67,11 +67,11 @@ logging.level.com.songpapeople.hashtagmap.crawler=debug
 
 slf4j(simple logging facade for java) 를 사용하면 됩니다.
 
-@Slf4j 많이 봤던 어노테이션이죠. lombok을 통해서 slf4j를 쉽게 사용할 수 있습니다.
+@Slf4j 많이 봤던 어노테이션일 거예요. lombok을 통해서 slf4j를 쉽게 사용할 수 있습니다.
 
 slf4j는 facade 패턴을 적용한 로깅 프레임워크입니다. 쉽게 말해서 slf4j는 로깅을 하기 위한 인터페이스들이고 logback은 skf4j를 구현한 구현체입니다.
 
-그래서 로그를 찍기 위해선 @Slf4j 어노테이션을 달아주시고 
+그래서 logback을 사용해서 로그를 찍기 위해선 @Slf4j 어노테이션을 달아주시고 
 
 ```java
 private final Logger logger = LoggerFactory.getLogger(this.getClass());
@@ -85,13 +85,13 @@ logger.info("info");
 
 이렇게 사용해주면 됩니다.
 
-Logger 객체에 많은 메서드들이 있고 매개 변수로 에러를 담을 수도 있으니 Logger 객체로 로그 레벨에 맞게 로그를 찍으면 됩니다.
+Logger 객체에 많은 메서드들이 있고 매개 변수로 에러를 담을 수도 있으니 로그 레벨에 맞게 로그를 찍으면 됩니다.
 
-여담으로 제가 리뷰받은 내용 중에 printStackTrace 메서드는 스택트레이스를 리플렉션 기반으로 찾아오기 때문에 성능이 좋지않으니 slf4j를 사용하라는 리뷰가 있었습니다! 
+여담으로 제가 리뷰받은 내용 중에 e.printStackTrace()로 자주사용하던 printStackTrace 메서드는 스택 트레이스를 리플렉션 기반으로 찾아오기 때문에 성능이 좋지않으니 slf4j를 사용하라는 리뷰가 있었습니다! 
 
-## 정리해보자.
+## 정리
 
-1. logback 라이브러리를 통해 로그를 콘솔에 찍거나 파일로 저장할 수 있다.(우리 서비스는 운영환경에서는 파일로 저장하고 운영환경이 아닐 땐 콘솔에 찍는다.)
+1. logback 라이브러리를 통해 로그를 콘솔에 찍거나 파일로 저장할 수 있다.(우리 서비스는 운영 환경에서는 파일로 저장하고 운영 환경이 아닐 땐 콘솔에 찍는다.)
 2. logback에 대한 설정은 web모듈의 resource파일 안에 logback-spring.xml 파일에 설정해뒀고 설정에 관한 자세한 내용은 비밥의 블로그글을 참고하자.
 3. logback-spring.xml 을 통해 한 설정과 별개로 yml 파일을 통해 패키지별로 로그레벨 설정을 다르게 줄 수 있다.(우리 서비스는 INFO로 되어있다. INFO보다 낮은 레벨은 무시)
 4. 설정한 logback을 통해 로그를 찍으려면 slf4j(Logger객체)를 사용하면 된다.
