@@ -32,7 +32,7 @@ spring-boot-starter-web 안에 spring-boot-starter-logging에 구현체가 �
 SpringBoot에서 설정 파일을 읽어오는 프로세스는 다음과 같은데요.
 
 1. classpath(resources디렉토리 밑)에 **logback-spring.xml파일**이 있으면 설정 파일을 읽어간다.
-2. ogback-spring.xml파일이 없다면 **.yml(.properties)파일**의 설정을 읽어간다.
+2. logback-spring.xml파일이 없다면 **.yml(.properties)파일**의 설정을 읽어간다.
 3. logback-spring.xml파일과 .yml(.properties)파일이 동시에 있으면 .yml(.properties) 설정 파일을 적용 후 **xml 파일이 적용**된다.
 
 제가 web 모듈의 resource 파일 안에 logback-spring.xml 파일을 추가해 둔 상태입니다.
