@@ -81,7 +81,8 @@ nginx가 성공적으로 설치되면 `/etc/nginx` 디렉토리가 생긴다.
 ![image](https://user-images.githubusercontent.com/39546083/88754693-49b52b00-d19a-11ea-8e1e-c61d8d718036.png)
 
 - conf.d: nginx 기본 설정 파일이 위치한 디렉토리
-- sites-enabled: nginx의 서버 설정 파일의 symlink가 위치하는 디렉토리. 여기에 있는 파일을 수정해서 reverse proxy, https 등을 적용해주면 된다.
+- sites-available: nginx의 서버 설정 파일을 작성하는 디렉토리. 가상 서버 파일을 이 경로에 여러 개 만들 수 있다. 구동 시킬 가상 서버의 symlink를 `/etc/nginx/sites-enabled`에 만들면 된다.
+- sites-enabled: nginx의 서버 설정 파일의 `symlink`가 위치하는 디렉토리. 이 경로에 생성된 symlink파일을 읽어서 nginx 서버가 실행된다.
 
 nginx가 제대로 설치되었는지 확인해보기 위해 nginx 서버를 실행시키고 브라우저를 이용해서 접속해본다.
 
@@ -95,21 +96,32 @@ $ sudo service nginx start
 
 ```java
 server {
-	listen 80;
-	listen [::]:80;
+        listen 80;
+        listen [::]:80;
+        return 301 https://hashtagmap.tk$request_uri;
 
-	access_log /var/log/nginx/reverse-access.log;
+        location / {
+                    proxy_pass http://127.0.0.1:8080;
+        }
+}
+
+server {
+        listen 443;
+		
+        access_log /var/log/nginx/reverse-access.log;
         error_log /var/log/nginx/reverse-error.log;
 
         location / {
-                proxy_pass http://127.0.0.1:8080;
-	}
+                    proxy_pass https://127.0.0.1:8080;
+        }
 }
 ```
 
 - listen 80; : 80포트의 프록시 서버. http 연결을 받아들인다. https 연결을 받으려면 server 스코프를 `listen 443` 으로 하나 더 만들면 된다.
+- listen 443; : 443포트의 프록시 서버는 https 연결을 받아들인다.
+- return 301 https://hashtagmap.tk$request_uri; : 80포트는 http 요청만 받는다. http 요청을 지정한 https 요청으로 포워딩한다. 301 응답은 `Moved Permanently` 영구적인 URL 리다이렉션을 위해서 사용된다.
 - access_log, error_log: 프록시 서버로 들어오는 요청 기록, 에러가 발생했을 때 로그 파일의 저장 위치를 지정한다.
-- location / : http://{서버 IP}:80 으로 접속했을 때 포워딩해주는 위치를 지정한다. 경로별로 포워딩 위치를 지정할 수 있다.
+- location / : http://{서버 IP}:80 으로 접속했을 때 포워딩해주는 위치를 지정한다. 경로별로 포워딩 위치를 지정할 수 있다. `127.0.0.1`은 jar가 배포중인 ec2의 ip로 이어진다. `localhost`로 생각하면 된다.
 
 위 파일을 작성했다면 nginx를 이용해서 가상 서버의 설정 파일을 작성한 것이다.
 
