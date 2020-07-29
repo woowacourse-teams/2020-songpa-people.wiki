@@ -24,7 +24,7 @@ Publish over SSH (Jenkins plugin)
 
 젠킨스 키 등록
 
-`sudo wget -q -O - https://pkg.jenkins.io/debian/jenkins-ci.org.key | sudo apt-key add -`
+`sudo wget -qO - https://pkg.jenkins.io/debian-stable/jenkins.io.key | apt-key add -`
 
 젠킨스 패키지 등록
 
