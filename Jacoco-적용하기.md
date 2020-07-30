@@ -190,6 +190,10 @@ jacocoTestCoverageVerification {
 5. excludes
     - verify 에서 제외할 클래스를 지정할 수 있습니다.패키지 레벨의 경로를 지정해주도록 합니다.경로에는 와일드 카드로 `*`와 `?`를 사용할 수 있습니다.
 
+### 검증 단위 기준
+
+![image](https://user-images.githubusercontent.com/39546083/88867420-63ad4700-d248-11ea-9af9-6b6d04ee7522.png)
+
 ### 하위 모듈에서 검증 기준 바꾸기
 
 하위 모듈에서 검증 기준을 따로 가져가고 싶다면 하위 모듈의 `build.gradle` 에 `jacocoTestCoverageVerification` 옵션을 따로 설정해주면 된다.
