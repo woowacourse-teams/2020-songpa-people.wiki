@@ -18,6 +18,7 @@
 * [Logback의 이해](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback%EC%9D%98-%EC%9D%B4%ED%95%B4)
 * [Jenkins CI/CD 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/jenkins-ci-cd)
 * [Nginx 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Nginx-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+* [HTTPS 작동 원리 및 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 
 ## 👩‍👩‍👧‍👧 회의 기록
 * [화면 레이아웃 설계](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%ED%99%94%EB%A9%B4-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%84%A4%EA%B2%8C)
