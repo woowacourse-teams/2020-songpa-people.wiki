@@ -127,7 +127,7 @@ Client Server 통신에 앞서 Server는 **CA에서 인증서를 받는습니다
 
 ## 실습
 
-저희가 실습한 CA는 Let'Encrypt 입니다. Let' Encrypt를 사용하면 무료로 SSL 인증서를 받을 수 있습니다. (대신 기간이 지나면 연장은 해주어야 합니다.)
+저희가 실습한 CA는 Let's Encrypt 입니다. Let's Encrypt를 사용하면 무료로 SSL 인증서를 받을 수 있습니다. (대신 기간이 지나면 연장은 해주어야 합니다.)
 
 ### 순서
 
