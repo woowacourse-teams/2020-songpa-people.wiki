@@ -4,29 +4,22 @@
 ## 👨‍🏫 팀 규칙
 * [팀 규칙](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 
-## 📜 기술 문서
-* [네이버 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%84%A4%EC%9D%B4%EB%B9%84-%EC%A7%80%EB%8F%84-API)
-* [카카오 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API)
-* [QueryDSL 의존성 추가하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/QueryDSL-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
-
-* [Spring Bean과 멤버변수 초기화 순서](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Spring-Boot%EC%99%80-JUnit-%ED%85%8C%EC%8A%A4%ED%8A%B8-Bean%EA%B3%BC-%EB%A9%A4%EB%B2%84%EB%B3%80%EC%88%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%88%9C%EC%84%9C)
-
-* [Instagram Crawling](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Instagram-Crawler)
-* [Jacoco 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jacoco-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
-* [Javascript KakaoMap Web API Plugin으로 사용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Javascript-Kakao-Web-Api-Plugin%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
-* [docker로 jenkins설치 시 플러그인 설치오류 해결방법](https://github.com/woowacourse-teams/2020-songpa-people/wiki/docker%EB%A1%9C-jenkins%EC%84%A4%EC%B9%98%EC%8B%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EC%B9%98-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95)
-* [Logback의 이해](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback%EC%9D%98-%EC%9D%B4%ED%95%B4)
+# 📜 기술 문서
+## ⚙ Infra
 * [Jenkins CI/CD 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/jenkins-ci-cd)
 * [Nginx 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Nginx-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+* [docker로 jenkins설치 시 플러그인 설치오류 해결방법](https://github.com/woowacourse-teams/2020-songpa-people/wiki/docker%EB%A1%9C-jenkins%EC%84%A4%EC%B9%98%EC%8B%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EC%B9%98-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95)
+## 👩‍💻 Frontend
+* [Javascript KakaoMap Web API Plugin으로 사용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Javascript-Kakao-Web-Api-Plugin%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
+## 👨‍💻 Backend
+
+* [Logback의 이해](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback%EC%9D%98-%EC%9D%B4%ED%95%B4)
 * [HTTPS 작동 원리 및 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
-
-## 👩‍👩‍👧‍👧 회의 기록
-* [화면 레이아웃 설계](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%ED%99%94%EB%A9%B4-%EB%A0%88%EC%9D%B4%EC%95%84%EC%9B%83-%EC%84%A4%EA%B2%8C)
-
-## 🧐질문정리
+* [Instagram Crawling](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Instagram-Crawler)
+* [Jacoco 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jacoco-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [JPA 주인문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%A7%88%EB%AC%B8%EC%A0%95%EB%A6%AC----JPA-%EC%96%91%EB%B0%A9%ED%96%A5-%EB%A7%B5%ED%95%91%EC%97%90%EC%84%9C-%EC%A3%BC%EC%9D%B8%EC%9D%B4-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88)
+* [QueryDSL 의존성 추가하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/QueryDSL-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
+* [Spring Bean과 멤버변수 초기화 순서](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Spring-Boot%EC%99%80-JUnit-%ED%85%8C%EC%8A%A4%ED%8A%B8-Bean%EA%B3%BC-%EB%A9%A4%EB%B2%84%EB%B3%80%EC%88%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%88%9C%EC%84%9C)
 * [H2 dialect 설정](https://github.com/woowacourse-teams/2020-songpa-people/wiki/H2-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%97%90-MySql-Dialect-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
-
-## 🌞 데일리
-* [데일리 노션 링크](https://www.notion.so/bedaa1d880724043b403cec72513ad96?v=e2c44144624d4624b565ac794aec8437)
-
+* [네이버 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%84%A4%EC%9D%B4%EB%B9%84-%EC%A7%80%EB%8F%84-API)
+* [카카오 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API)
