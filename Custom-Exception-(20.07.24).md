@@ -17,7 +17,7 @@ Custom Exception을 어떻게 정리하는 게 좋을까?
 * 타미
   * 각 모듈에 하나의 Custom Exception
   * 우리끼리 예외 상태 코드를 정하는 Exception
-   * 실무에서 사용
+    * 실무에서 사용
 * 라빈
   * 모듈 별로 Exception을 만들 되, 세분화하자
 * 비밥
