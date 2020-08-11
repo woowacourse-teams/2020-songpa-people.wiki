@@ -24,3 +24,5 @@
 * [H2 dialect 설정](https://github.com/woowacourse-teams/2020-songpa-people/wiki/H2-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%97%90-MySql-Dialect-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 * [네이버 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%84%A4%EC%9D%B4%EB%B9%84-%EC%A7%80%EB%8F%84-API)
 * [카카오 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API)
+
+## 🤔트러블슈팅
