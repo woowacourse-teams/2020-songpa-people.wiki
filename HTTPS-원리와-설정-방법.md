@@ -204,7 +204,7 @@ $ sudo apt-get update #apt-get 업데이트
 
 1. **파일 위치로 이동하기**
 
-    Server에 인증서를 등록하기 위해 /etc/nginx/sites_available/default로 이동합니다.
+    Server에 인증서를 등록하기 위해 /etc/nginx/sites-available/default로 이동합니다.
 
    :bangbang: (참고) 절대경로 - root부터 시작되는 경로입니다.
 
