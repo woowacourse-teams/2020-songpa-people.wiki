@@ -26,3 +26,4 @@
 * [카카오 지도 API](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%A7%80%EB%8F%84-API)
 
 ## 🤔 트러블슈팅
+* [데이터베이스 외부 접속 문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%AC%B8%EC%A0%9C)
