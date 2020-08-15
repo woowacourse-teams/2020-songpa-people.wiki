@@ -80,6 +80,20 @@ self.addEventListener("fetch", event => {
   );
 });
 ```
+***
+## Service Worker LifeCycle
+
+- register -> install -> activate-> fetch
+
+- register : 서비스워커를 설치 하려면 서비스워커를 등록해야 된다.
+
+- install : 해당페이지를 처음 방문할 때 install 이벤트 발생, 페이지 자산을 캐시하는 곳
+
+- activate : 설치된 서비스 워커가 제어권을 갖은 상태, push 및 sync와 같은 함수가 처리할 준비가 됨.
+
+fetch : 서비스워커를 설치 완료 후 캐시된 응답을 반환받음.
+***
+
 그리고 웹페이지에 접속하면 console창에 다음과 같은 메시지가 뜨는 것을 확인할 수 있습니다.
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbafHa9%2FbtqGCMu0vMT%2FocXjGPpz3hbkO5jhclneek%2Fimg.png" width="60%">
 
