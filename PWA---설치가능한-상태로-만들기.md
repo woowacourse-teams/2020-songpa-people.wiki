@@ -4,6 +4,9 @@
 [lighthouse 설치하기](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=ko)
 - 사용방법은 개발자도구에서 Lighthouse 항목을 찾아 generate reports를 누르면 됨
 
+report를 보면 중간 pwa항목에 installable항목 3개가 있습니다.
+이 3개 항목을 만족시키면 설치가능한 앱으로 동작하는 것입니다. 
+
 # 1단계 서비스 워커 등록하기
 ***
 근데 우리 서비스에는 처음에 프로젝트를 생성할때부터 pwa항목을 체크했기 때문에 서비스워커가 등록되어있음
