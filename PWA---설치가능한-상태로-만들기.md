@@ -2,7 +2,7 @@
 ### 시작하기 전에! - lighthouse
 웹 앱의 품질을 측정해 시각화하여 보여주는 크롬 익스텐션. 그리고 추가적으로 pwa로 동작 가능한지, 불가능하다면 무엇이 부족한지까지 알려줍니다.
 [lighthouse 설치하기](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk?hl=ko)
-- 사용방법은 개발자도구에서 Lighthouse 항목을 찾아 generate reports를 누르면 됨
+- 사용방법은 설치 후에 개발자도구에서 Lighthouse 항목을 찾아 generate reports를 누르면 됨
 
 report를 보면 중간 pwa항목에 installable항목 3개가 있습니다.
 이 3개 항목을 만족시키면 설치가능한 앱으로 동작하게 됩니다.
