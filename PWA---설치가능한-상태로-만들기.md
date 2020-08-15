@@ -91,7 +91,7 @@ self.addEventListener("fetch", event => {
 
 - activate : 설치된 서비스 워커가 제어권을 갖은 상태, push 및 sync와 같은 함수가 처리할 준비가 됨.
 
-fetch : 서비스워커를 설치 완료 후 캐시된 응답을 반환받음.
+- fetch : 서비스워커를 설치 완료 후 캐시된 응답을 반환받음.
 ***
 
 그리고 웹페이지에 접속하면 console창에 다음과 같은 메시지가 뜨는 것을 확인할 수 있습니다.
