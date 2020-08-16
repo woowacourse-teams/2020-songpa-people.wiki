@@ -30,3 +30,4 @@
 * [데이터베이스 외부 접속 문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%AC%B8%EC%A0%9C)
 * [jenkins / Publish over SSH에서 파일이 전달되지 않는 문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jenkins---Publish-over-SSH-%EC%82%AC%EC%9A%A9%EC%8B%9C-%ED%8C%8C%EC%9D%BC%EC%A0%84%EB%8B%AC-%EC%98%A4%EB%A5%98(No-such-file-or-directory))
 * [H2 데이터베이스에 native query 적용 문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/H2-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EC%97%90-native-query-%EC%A0%81%EC%9A%A9-%EB%AC%B8%EC%A0%9C)
+* [ec2에 한국 표준시 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/ec2%EC%97%90-%ED%95%9C%EA%B5%AD-%ED%91%9C%EC%A4%80%EC%8B%9C-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
