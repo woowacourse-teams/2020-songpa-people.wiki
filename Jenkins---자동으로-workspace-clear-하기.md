@@ -38,6 +38,7 @@ admin과 web은 freestyle project로 만든 아이템이고, woowacourse-teams�
 그래서 찾은 방법은 web이나 admin을 빌드하고 배포하는 CD작업을 할 때, 빌드 스크립트에  /var/lib/jenkins/workspace를 clear해주는 명령어를 살짝 끼워넣는 방법을 택했다.
 
 <img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F00af54ad-19b9-48f7-99bf-5e6a5fc7bed2%2F_2020-08-18__7.41.02.png?table=block&id=1c7871a8-fc46-46fc-bb27-592cb0d50541&width=2950&cache=v2" width=70%>
+
 이렇게하고 build를 해본결과... 에러가 발생하였다.
 
 문제는 권한!
