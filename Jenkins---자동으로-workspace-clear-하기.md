@@ -1,5 +1,8 @@
 # Jenkins / 자동으로 workspace clear 하기
 
+jenkins가 자꾸 죽어버리는 문제가 발생하였다.
+원인은 쌓여있는 build결과물로 판단되어 CI/CD과정에서 build결과물을 clear해주는 과정을 추가하기로 했다.
+
 ## 사실은 이미 있는 기능!
 
 젠킨스 아이템의 구성에 들어가 보면 "Delete workspace before..."이라는 곳이 있다.
