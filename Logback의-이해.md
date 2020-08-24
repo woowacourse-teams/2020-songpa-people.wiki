@@ -75,14 +75,9 @@ facade 패턴은 라이브러리 같은 어떤 소프트웨어의 다른 커다�
 
 그래서 logback을 사용해서 로그를 찍기 위해선 @Slf4j 어노테이션을 달아주시고 
 
-```java
-private final Logger logger = LoggerFactory.getLogger(this.getClass());
-```
-
-위 처럼 Logger 객체를 생성해준 다음
 
 ```java
-logger.info("info");
+log.info("info");
 ```
 
 이렇게 사용해주면 됩니다.
