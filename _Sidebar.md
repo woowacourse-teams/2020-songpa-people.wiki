@@ -11,6 +11,8 @@
 * [docker로 jenkins설치 시 플러그인 설치오류 해결방법](https://github.com/woowacourse-teams/2020-songpa-people/wiki/docker%EB%A1%9C-jenkins%EC%84%A4%EC%B9%98%EC%8B%9C-%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8-%EC%84%A4%EC%B9%98-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95)
 * [데이터베이스 마이그레이션](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
 * [Logback, Error 로그 Slack 알림 받기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback,-Error-%EB%A1%9C%EA%B7%B8-Slack-%EC%95%8C%EB%A6%BC-%EB%B0%9B%EA%B8%B0)
+* [Jacoco 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jacoco-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+
 ## 👩‍💻 Frontend
 * [Javascript KakaoMap Web API Plugin으로 사용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Javascript-Kakao-Web-Api-Plugin%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [설치가능한 앱, pwa](https://github.com/woowacourse-teams/2020-songpa-people/wiki/PWA---%EC%84%A4%EC%B9%98%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%83%81%ED%83%9C%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
@@ -19,7 +21,6 @@
 * [Logback의 이해](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback%EC%9D%98-%EC%9D%B4%ED%95%B4)
 * [HTTPS 작동 원리 및 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 * [Instagram Crawling](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Instagram-Crawler)
-* [Jacoco 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jacoco-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [JPA 주인문제](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EC%A7%88%EB%AC%B8%EC%A0%95%EB%A6%AC----JPA-%EC%96%91%EB%B0%A9%ED%96%A5-%EB%A7%B5%ED%95%91%EC%97%90%EC%84%9C-%EC%A3%BC%EC%9D%B8%EC%9D%B4-%EC%A0%95%EC%83%81%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%99%EC%9E%91%ED%95%98%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88)
 * [QueryDSL 의존성 추가하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/QueryDSL-%EC%9D%98%EC%A1%B4%EC%84%B1-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0)
 * [Spring Bean과 멤버변수 초기화 순서](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Spring-Boot%EC%99%80-JUnit-%ED%85%8C%EC%8A%A4%ED%8A%B8-Bean%EA%B3%BC-%EB%A9%A4%EB%B2%84%EB%B3%80%EC%88%98-%EC%B4%88%EA%B8%B0%ED%99%94-%EC%88%9C%EC%84%9C)
