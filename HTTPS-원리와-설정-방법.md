@@ -190,7 +190,7 @@ $ sudo apt-get update #apt-get 업데이트
     - Certbot이 위한 간이 웹 서버를 돌려서 Let's Encrypt 서버로부터 오는 도메인 인증 요청을 직접 받아서 처리하는 방식입니다.
     - 인증을 받을 동안 서버를 중단해야 합니다.
     - **별도의 설정이 필요없기 때문에 간단한 Standalone 방식을 채택했습니다.**
-    - 인증요청 `sudo certbot certonly –-standalone -d [도메인명]`
+    - 인증요청 `sudo certbot certonly --standalone -d [도메인명]`
     - :bangbang:이 때, 도메인명은 www를 제외하고, tommytommy.com와 같이 입력하셔야 합니다.
     - :bangbang: 이 때, nginx server를 중단시켜야 합니다.
 - Webroot
