@@ -112,7 +112,7 @@ server {
         error_log /var/log/nginx/reverse-error.log;
 
         location / {
-                    proxy_pass https://127.0.0.1:8080;
+                    proxy_pass http://127.0.0.1:8080;
         }
 }
 ```
