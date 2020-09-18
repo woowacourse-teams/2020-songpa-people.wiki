@@ -12,6 +12,7 @@
 * [데이터베이스 마이그레이션](https://github.com/woowacourse-teams/2020-songpa-people/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98)
 * [Logback, Error 로그 Slack 알림 받기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback,-Error-%EB%A1%9C%EA%B7%B8-Slack-%EC%95%8C%EB%A6%BC-%EB%B0%9B%EA%B8%B0)
 * [Jacoco 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jacoco-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
+* [SonarQube 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/SonarQube-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ## 👩‍💻 Frontend
 * [Javascript KakaoMap Web API Plugin으로 사용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Javascript-Kakao-Web-Api-Plugin%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
