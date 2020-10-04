@@ -18,6 +18,7 @@
 * [Javascript KakaoMap Web API Plugin으로 사용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Javascript-Kakao-Web-Api-Plugin%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [설치가능한 앱, pwa](https://github.com/woowacourse-teams/2020-songpa-people/wiki/PWA---%EC%84%A4%EC%B9%98%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%83%81%ED%83%9C%EB%A1%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 ## 👨‍💻 Backend
+* [Spring Batch Meta Table](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Spring-Batch-Meta-Table)
 * [Spring Batch Transaction](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Spring-Batch-Transaction-%EB%B2%94%EC%9C%84)
 * [Logback의 이해](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Logback%EC%9D%98-%EC%9D%B4%ED%95%B4)
 * [HTTPS 작동 원리 및 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/HTTPS-%EC%9B%90%EB%A6%AC%EC%99%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
