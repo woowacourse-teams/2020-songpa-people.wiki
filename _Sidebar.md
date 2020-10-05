@@ -37,3 +37,4 @@
 * [ec2에 한국 표준시 적용하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/ec2%EC%97%90-%ED%95%9C%EA%B5%AD-%ED%91%9C%EC%A4%80%EC%8B%9C-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
 * [ec2의 MySql 접속 포트 변경하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/ec2%EC%9D%98-MySql-%EC%A0%91%EC%86%8D-%ED%8F%AC%ED%8A%B8-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 * [간헐적으로 다운되던 jenkins 이슈 / 자동으로 workspace clear](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jenkins---%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-workspace-clear-%ED%95%98%EA%B8%B0)
+* [JPA Repository Transaction 예외](https://github.com/woowacourse-teams/2020-songpa-people/wiki/JPA-Repository%EC%99%80-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%98%88%EC%99%B8)
