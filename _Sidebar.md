@@ -38,4 +38,4 @@
 * [ec2의 MySql 접속 포트 변경하기](https://github.com/woowacourse-teams/2020-songpa-people/wiki/ec2%EC%9D%98-MySql-%EC%A0%91%EC%86%8D-%ED%8F%AC%ED%8A%B8-%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0)
 * [간헐적으로 다운되던 jenkins 이슈 / 자동으로 workspace clear](https://github.com/woowacourse-teams/2020-songpa-people/wiki/Jenkins---%EC%9E%90%EB%8F%99%EC%9C%BC%EB%A1%9C-workspace-clear-%ED%95%98%EA%B8%B0)
 * [JPA Repository Transaction 예외](https://github.com/woowacourse-teams/2020-songpa-people/wiki/JPA-Repository%EC%99%80-%ED%8A%B8%EB%9E%9C%EC%9E%AD%EC%85%98-%EC%98%88%EC%99%B8)
-* [instagram 데이터를 수집하며 겪었던 문제들]https://github.com/woowacourse-teams/2020-songpa-people/wiki/instagram-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%88%98%EC%A7%91%ED%95%98%EB%A9%B0-%EA%B2%AA%EC%97%88%EB%8D%98-%EB%AC%B8%EC%A0%9C%EB%93%A4
+* [instagram 데이터를 수집하며 겪었던 문제들](https://github.com/woowacourse-teams/2020-songpa-people/wiki/instagram-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%88%98%EC%A7%91%ED%95%98%EB%A9%B0-%EA%B2%AA%EC%97%88%EB%8D%98-%EB%AC%B8%EC%A0%9C%EB%93%A4)
