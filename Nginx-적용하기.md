@@ -88,13 +88,13 @@ nginx가 제대로 설치되었는지 확인해보기 위해 nginx 서버를 실
 
 nginx 서버 접속 경로는 ec2의 퍼블릭 ip로 접속하면 된다.
 
-```java
+```bash
 $ sudo service nginx start
 ```
 
 **/etc/nginx/sites-available/default 수정하기**
 
-```java
+```bash
 server {
         listen 80;
         listen [::]:80;
@@ -131,12 +131,59 @@ server {
 
 /etc/nginx/sites-available 폴더에 가상 서버 설정 파일의 이름을 `default` 로 작성했으므로 /etc/nginx/sites-enabled 폴더에서 다음 명령어를 입력한다.
 
-```java
+```bash
 $ sudo ln -s /etc/nginx/sites-available/default /etc/nginx/sites-enabled
 ```
 
 해당 파일을 만들고 난 후 다음 명령어를 입력해서 nginx를 재시작 해준다.
 
-```java
+```bash
 $ sudo service nginx restart
 ```
+
+---
+현재 적용한 전체 Nginx 설정파일 내용입니다. (/etc/nginx/sites-available/default)
+
+```bash
+server {
+    if ($host = themiso.kr) {
+        return 301 https://$host$request_uri;
+    } # managed by Certbot
+
+        listen 80;
+        listen [::]:80;
+
+        server_name themiso.kr;
+
+        proxy_ssl_server_name on;
+
+        return 301 https://themiso.kr$request_uri;
+
+        include /etc/nginx/conf.d/service-url.inc;
+
+        location / {
+                 proxy_pass http://$service_url;
+        }
+}
+
+server {
+        listen 443;
+
+        server_name themiso.kr;
+
+        ssl on;
+    ssl_certificate /etc/letsencrypt/live/themiso.kr/fullchain.pem; # managed by Certbot
+    ssl_certificate_key /etc/letsencrypt/live/themiso.kr/privkey.pem; # managed by Certbot
+
+        access_log /var/log/nginx/reverse-access.log;
+        error_log /var/log/nginx/reverse-error.log;
+
+        include /etc/nginx/conf.d/service-url.inc;
+
+        location / {
+                 proxy_pass http://$service_url;
+        }
+
+}
+```
+기존 설정과 변경된 점은 ssl 인증 정보에 대한 내용이 추가되어서 http -> https로 포워딩 해주고 있다.
